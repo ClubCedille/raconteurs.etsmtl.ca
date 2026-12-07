@@ -1,7 +1,7 @@
 ---
 title: Rapiéçage
-media_order: FacebbokReflexionsParasites.png
-list_summary: 'Réflexion Parasites est la quatrième création en 24h des Raconteurs d''Angles, utilisant les miroirs comme ressource créative.  Objet spéculaire et troublant, il reflète, déforme, dissimule… voire révèle. Il capte les regards, conteste l’identité et nous confronte à notre propre image. (HIV25)'
+media_order: affiche.png
+list_summary: 'En 24 heures, treize artistes de tous horizons se lancent à nouveau dans l''aventure : créer un spectacle de toute pièce. Cette fois, les Raconteurs d''Angles se glissent dans les plis du tissu. Fragile et résistant, tendre et rugueux, il habille nos corps comme nos histoires. Il se porte, s''effiloche, se recoud. Il garde la trace de ceux qui l''ont porté. Chaque pli cache une histoire. Venez voir RAPIÉÇAGE, la pièce qu''on a cousue pour vous.'
 taxonomy:
     category:
         - blog
@@ -13,13 +13,9 @@ content:
     items: '@self.modular'
 ---
 
-## Réflexions Parasites, création en 24 h d'hiver 2026
+## Rapiéçage, création en 24 h d'automne 2026
 
-Déterminé(e)s, douze artistes de tous horizons ont relevé une nouvelle fois le pari de créer un spectacle original en seulement 24 heures.
-
-Ainsi, les Raconteurs d’Angles sont fier·ères de présenter leur toute nouvelle création : Réflexions Parasites.
-
-Après les clés, les cordes, les dés et le papier, c’est maintenant le miroir qui devient notre matière première. Objet spéculaire et troublant, il reflète, déforme, dissimule… voire révèle. Il capte les regards, conteste l’identité et nous confronte à notre propre image.
+En 24 heures, treize artistes de tous horizons se lancent à nouveau dans l'aventure : créer un spectacle de toute pièce. Cette fois, les Raconteurs d'Angles se glissent dans les plis du tissu. Fragile et résistant, tendre et rugueux, il habille nos corps comme nos histoires. Il se porte, s'effiloche, se recoud. Il garde la trace de ceux qui l'ont porté. Chaque pli cache une histoire. Venez voir RAPIÉÇAGE, la pièce qu'on a cousue pour vous.
 
 📍 **LIEU** : Amphithéâtre A-1600, 1100, rue Notre-Dame Ouest, Montréal, QC H3C 1K3
 
@@ -27,22 +23,22 @@ Après les clés, les cordes, les dés et le papier, c’est maintenant le miroi
 🗓️ **DATES** :
 <ul style="list-style-type: disc;">
     <li>
-    Jeudi 9 avril - 12 h 30 
+    Jeudi 26 novembre - 12 h 30 
          </li>    
     <li>
-    Vendredi 10 avril - 12 h 30
+    Vendredi 27 novembre - 12 h 30
          </li>
     <li>
-    Samedi 11 avril - 12 h 30
+    Vendredi 27 novembre - 12 h 30
       </li>
     <li>
-    Samedi 11 avril - 19 h 30
+    Samedi 28 novembre - 19 h 30
         </li>
 </ul>
 
 ⏱️ **DURÉE** : ~ 45 minutes
 
-🎟️ **TARIF** : [Inscription obligatoire et GRATUITE](https://www.zeffy.com/fr-CA/ticketing/reflexions-parasites-un-spectacle-des-raconteurs-dangles)
+🎟️ **TARIF** : [Inscription obligatoire et GRATUITE](https://lepointdevente.com/billets/raconteurs)
 
 _Il y aura sur place la possibilité de faire un don en ligne ou en argent comptant pour nous encourager. Votre contribution aide à financer nos projets et à assurer la pérennité de nos activités._
 
